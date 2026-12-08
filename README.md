@@ -55,6 +55,28 @@
 
 ---
 
+## 界面预览
+
+### 管理端
+
+<p align="center">
+  <img src="docs/images/admin-dashboard.jpg" width="440" alt="工作台" />
+  <img src="docs/images/admin-seat-map.jpg" width="440" alt="座位图" />
+</p>
+<p align="center">
+  <img src="docs/images/admin-reservation.jpg" width="880" alt="预约管理" />
+</p>
+
+### 用户端 H5
+
+<p align="center">
+  <img src="docs/images/h5-booking.jpg" width="300" alt="选座预约" />
+  &nbsp;&nbsp;
+  <img src="docs/images/h5-orders.jpg" width="300" alt="我的预约" />
+</p>
+
+---
+
 ## 系统架构
 
 ```mermaid
