@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f2f6f5;
+  color: #1f2d2b;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  min-height: 100%;
+  padding-bottom: 76px;
+}
+
+.page-body {
+  padding: 12px 14px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #12302c;
+  margin: 16px 2px 10px;
+}
+
+.muted {
+  color: #8a9b98;
+  font-size: 12px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #173b36, #2f7e73);
+  color: #fff;
+  padding: 26px 20px 30px;
+  border-radius: 0 0 22px 22px;
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.hero p {
+  margin: 0;
+  color: #bfe0da;
+  font-size: 13px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(15, 46, 43, 0.06);
+}
+
+.amount {
+  color: #e46b8a;
+  font-weight: 700;
+}
+
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  background: #fff;
+  box-shadow: 0 -4px 16px rgba(15, 46, 43, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+}
+
+.bottom-bar .price {
+  font-size: 13px;
+  color: #5a716d;
+}
+
+.bottom-bar .price strong {
+  font-size: 22px;
+  color: #e46b8a;
+  margin-left: 4px;
+}
